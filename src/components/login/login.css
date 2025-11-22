@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: rgb(255, 255, 255);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+     justify-content: center;
+    
+}
+.form{
+    background-color: rgba(251, 153, 78, 0.736);
+    height: 500px;
+    width: 500px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px 5px rgb(107, 101, 101);
+}
+.heading{
+    font-size: 40px;
+    color: rgb(44, 50, 50);
+    position: relative;
+    left: 160px;
+    top: 20px;
+
+}
+.lable{
+    font-size: 20px;
+    color: rgb(44, 50, 50);
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+.input{
+    background-color: rgb(212, 211, 210);
+    border-color: black ;
+    border-radius: 4px;
+    border-style: solid;
+    width: 400px;
+    height: 50px;   
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+.button{
+    background-color: green;
+    color: white;
+    width: 400px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+   
+}
+.google{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    width: 400px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+
+.link{
+    font-size: 20px;
+    color: rgb(44, 50, 50);
+    position: relative;
+    left: 200px;
+    top: 40px;
+}

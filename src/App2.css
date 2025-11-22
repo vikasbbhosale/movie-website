@@ -1,0 +1,39 @@
+
+.welcome-container {
+  height: 100vh;
+  width: 100%;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfX4T9VbSZnOkdGQUrjuebg9Ev5GJ_tvOJYg&s");
+  background-size: cover;
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    text-align: center;
+  }
+  
+  .welcome-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  
+  .welcome-button {
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  .welcome-button:hover {
+    transform: scale(1.1);
+    background-color: darkred;
+  }
+  
